@@ -1,0 +1,13 @@
+/* styles.css */
+body { font-family: Arial, sans-serif; margin: 20px; background:#d3c0c0; color:#000000; background-image: url("escola.jpg");}
+.container { max-width:900px; margin: 0 auto; background:#c9c9c9; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(189, 202, 189, 0.06); }
+header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; }
+nav a { margin-right:12px; text-decoration:none; color:#000000; }
+table { width:100%; border-collapse:collapse; margin-top:10px; }
+table th, table td { padding:8px; border:1px solid #000000; text-align:left; }
+form input, form select { padding:8px; width:100%; box-sizing:border-box; margin-bottom:10px; }
+.btn { display:inline-block; padding:8px 12px; background:#007bff; color:#fff; text-decoration:none; border-radius:6px; }
+.btn.secondary { background:#6c757d; }
+.small { font-size:0.9em; color:#666; }
+.success { color:green; }
+.error { color:red; }
